@@ -17,6 +17,7 @@ source = { virtual = "." }
 dependencies = [
     { name = "common" },
     { name = "ipm" },
+    { name = "jaxtyping" },
     { name = "pytest-unordered" },
     { name = "scipy" },
     { name = "simplex" },
@@ -33,6 +34,7 @@ dev = [
 requires-dist = [
     { name = "common", editable = "common" },
     { name = "ipm", editable = "ipm" },
+    { name = "jaxtyping", specifier = ">=0.3.9" },
     { name = "pytest-unordered", specifier = ">=0.7.0" },
     { name = "scipy", specifier = ">=1.17.1" },
     { name = "simplex", editable = "simplex" },
